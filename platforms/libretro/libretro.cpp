@@ -292,16 +292,15 @@ void retro_set_environment(retro_environment_t cb)
         log_cb = fallback_log;
 
     static const struct retro_controller_description controllers[] = {
-        { "Joypad Auto", RETRO_DEVICE_JOYPAD },
-        { "Joypad Port Empty", RETRO_DEVICE_NONE },
         { "Nintendo Game Boy", RETRO_DEVICE_GAMEBOY },
+        { "Joypad Port Empty", RETRO_DEVICE_NONE },
     };
 
     static const struct retro_controller_info ports[] = {
-        { controllers, 3 },
-        { controllers, 3 },
-        { controllers, 3 },
-        { controllers, 3 },
+        { controllers, 2 },
+        { controllers, 2 },
+        { controllers, 2 },
+        { controllers, 2 },
         { NULL, 0 },
     };
 
